@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{{ page.title }}</title>
+  <meta name="description" content="{{ page.description }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <link rel="alternate" hreflang="de" href="{{ site.url }}/formfolge/">
+  <link rel="alternate" hreflang="en" href="{{ site.url }}/formfolge/en/">
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}/formfolge/en/">
+  <link rel="icon" type="image/png" href="/formfolge/medien/icon.png">
+  <link rel="apple-touch-icon" href="/formfolge/medien/icon.png">
+  <link rel="preload" href="/formfolge/schriften/Jost-300-Light.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/formfolge/formfolge.css">
+  <meta property="og:title" content="Formfolge">
+  <meta property="og:description" content="{{ page.description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ site.url }}/formfolge/medien/video-{{ page.lang }}-hell.jpg">
+</head>
+<body>
+  {{ content }}
+  <script>
+    // The demo loops silently. It stands still for those who ask for reduced motion, and the button
+    // below it stops and starts it (WCAG 2.2.2).
+    (function () {
+      var video = document.querySelector(".demo video");
+      var button = document.querySelector(".demo button");
+      if (!video || !button) return;
+      function update() {
+        button.textContent = video.paused ? button.dataset.play : button.dataset.pause;
+      }
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        video.removeAttribute("autoplay");
+        video.pause();
+      }
+      button.hidden = false;
+      button.addEventListener("click", function () {
+        if (video.paused) { video.play(); } else { video.pause(); }
+      });
+      video.addEventListener("play", update);
+      video.addEventListener("pause", update);
+      update();
+    })();
+  </script>
+</body>
+</html>

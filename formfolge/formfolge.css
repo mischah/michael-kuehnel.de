@@ -1,0 +1,178 @@
+/* Formfolge: paper, a sheet with hairlines, Jost for what one reads off, Spectral for sentences.
+   Colours and type steps as in the app (formfolge.md, "Oberfläche"). */
+
+@font-face { font-family: "Jost"; font-weight: 300; font-display: swap; src: url("schriften/Jost-300-Light.woff2") format("woff2"); }
+@font-face { font-family: "Jost"; font-weight: 500; font-display: swap; src: url("schriften/Jost-500-Medium.woff2") format("woff2"); }
+@font-face { font-family: "Spectral"; font-weight: 400; font-display: swap; src: url("schriften/Spectral-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Spectral"; font-weight: 400; font-style: italic; font-display: swap; src: url("schriften/Spectral-Italic.woff2") format("woff2"); }
+
+:root {
+  --paper: #E9E9E4;
+  --sheet: #F0F0EC;
+  --ink: #22262B;
+  --gray: #5C6066;
+  --hairline: rgba(34, 38, 43, 0.22);
+  --rule: 1px solid var(--hairline);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1A1D21;
+    --sheet: #22262B;
+    --ink: #F0F0EC;
+    --gray: #A4A8AA;
+    --hairline: rgba(240, 240, 236, 0.24);
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  padding: 24px 12px;
+  font: 400 16px/24px "Spectral", Georgia, serif;
+}
+
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+.blatt {
+  max-width: 880px;
+  margin: 0 auto;
+  background: var(--sheet);
+  border: 1px solid var(--ink);
+}
+
+/* Labels: Jost 500, 11 pt, capitals, 16 % tracking. */
+.beschriftung, .kopf, .abschnitt, .tasten a, .demo button {
+  font: 500 11px/13.2px "Jost", system-ui, sans-serif;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.kopf {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 14px 16px;
+  border-bottom: var(--rule);
+}
+
+.kopf a { text-decoration: underline; }
+.kopf span { color: var(--gray); }
+
+.titel { padding: 24px 16px 20px; border-bottom: var(--rule); }
+
+h1 {
+  margin: 0;
+  font: 300 64px/64px "Jost", system-ui, sans-serif;
+  letter-spacing: -0.03em;
+}
+
+.satz { margin: 12px 0 0; font-style: italic; font-size: 18px; line-height: 26px; }
+
+.spiel { display: grid; grid-template-columns: 1fr; border-bottom: var(--rule); }
+
+.demo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 24px 16px;
+  border-bottom: var(--rule);
+}
+
+.demo video {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  aspect-ratio: 640 / 1386;
+  border: var(--rule);
+  background: var(--paper);
+}
+
+.demo button {
+  padding: 6px 10px;
+  color: var(--gray);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.abschnitt {
+  margin: 0;
+  padding: 14px 16px;
+  color: var(--gray);
+  border-bottom: var(--rule);
+}
+
+/* Rows like the rules: a keyword in Jost, the sentence in Spectral. */
+.zeilen { margin: 0; }
+
+.zeile {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: var(--rule);
+}
+
+.zeile dt { font: 500 15px/24px "Jost", system-ui, sans-serif; }
+.zeile dd { margin: 0; }
+
+.bilder {
+  display: flex;
+  gap: 12px;
+  margin: 0;
+  padding: 16px;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  border-bottom: var(--rule);
+}
+
+.bilder li { flex: 0 0 auto; scroll-snap-align: start; }
+
+.bilder img {
+  display: block;
+  width: 180px;
+  height: auto;
+  aspect-ratio: 600 / 1298;
+  border: var(--rule);
+}
+
+.tasten {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+}
+
+.tasten a {
+  display: block;
+  padding: 16px 12px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+}
+
+.tasten a + a { border-left: var(--rule); }
+.tasten a:hover { background: var(--paper); }
+
+@media (min-width: 760px) {
+  body { padding: 48px 24px; }
+  .spiel { grid-template-columns: 340px 1fr; }
+  .demo { border-bottom: 0; border-right: var(--rule); }
+  .spiel { border-bottom: 0; }
+  .spiel .zeilen { border-bottom: var(--rule); }
+  .spiel .zeile:last-child { border-bottom: 0; }
+  .bilder { overflow-x: visible; flex-wrap: wrap; justify-content: space-between; }
+  .bilder img { width: 152px; }
+}
+
+@media (max-width: 420px) {
+  h1 { font-size: 48px; line-height: 52px; }
+  .zeile { grid-template-columns: 1fr; gap: 2px; }
+}
