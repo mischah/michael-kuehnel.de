@@ -13,9 +13,9 @@ Diese Datenschutzerklärung gilt für das iPhone-Spiel „Formfolge“. Sie besc
 
 ## Kurzfassung
 
-- Die Fassung aus dem App Store geht nicht ins Netz und erfasst keine Daten. Dein Spielstand, deine Wertungen und deine Einstellungen bleiben auf deinem iPhone.
+- Die Fassung aus dem App Store erfasst keine Daten. Dein Spielstand, deine Wertungen und deine Einstellungen bleiben auf deinem iPhone.
+- Bist du bei Game Center angemeldet, meldet die App deine Erfolge im Spiel an Game Center von Apple.
 - Nur die Testfassung über TestFlight sendet anonyme Signale zur Nutzung an den Dienst TelemetryDeck in Deutschland, damit ich sehe, wo das Spiel zu leicht, zu schwer oder unverständlich ist.
-- Bist du bei Game Center angemeldet, meldet die Testfassung außerdem deine Erfolge im Spiel an Game Center von Apple.
 - Es gibt kein Konto, keine Werbung, kein Tracking und keine Käufe in der App.
 
 ## Verantwortlicher
@@ -32,7 +32,7 @@ Siehe auch [Impressum](/formfolge/impressum.html).
 
 Welche Aufgaben du gelöst hast, deine Wertungen, den Stand einer angefangenen Aufgabe und deine Einstellungen (z. B. Ton, Haptik, Erscheinungsbild und Hilfen) speichert die App nur lokal auf deinem iPhone. Sie werden nicht an mich oder Dritte übertragen. Wenn du die App löschst, sind diese Daten ebenfalls gelöscht. Die Wertungen kannst du außerdem in der App unter „Wertung löschen“ entfernen.
 
-Die Fassung aus dem App Store baut keine Verbindung ins Netz auf und enthält keine Software von Dritten.
+Die Fassung aus dem App Store enthält keine Software von Dritten und sendet mir nichts. Ins Netz geht sie nur, wenn du bei Game Center angemeldet bist (siehe unten).
 
 ## Messen in der Testfassung (TestFlight)
 
@@ -56,17 +56,17 @@ Die App sendet keinen Namen, keine E-Mail-Adresse, keinen Standort und keinen fr
 
 **Speicherdauer:** Die Signale liegen bei TelemetryDeck. Ich lösche sie spätestens sechs Monate nach dem Ende der Testphase. In Sicherungen von TelemetryDeck können Teile davon nach deren Angaben noch bis zu drei Monate länger liegen. Weil die Kennung keiner Person zugeordnet werden kann, lassen sich die Signale einer einzelnen Installation nicht gezielt löschen.
 
-## Game Center in der Testfassung
+## Game Center
 
-Dieser Abschnitt gilt nur für die Testfassung über TestFlight. Die Fassung aus dem App Store nutzt Game Center nicht.
+Dieser Abschnitt gilt für die Fassung aus dem App Store und für die Testfassung.
 
-**Was passiert:** Game Center ist ein Dienst von Apple. Bist du auf deinem iPhone bei Game Center angemeldet, meldet sich die Testfassung beim Start dort an und überträgt, wie weit du bei den Erfolgen des Spiels bist, etwa „Erste Form“ oder „Kapitel I“. Grundlage dafür sind deine Wertungen. Die Erfolge erscheinen in deinem Profil in Game Center, und je nach deinen Einstellungen dort sehen sie auch deine Freunde. Ranglisten gibt es nicht.
+**Was passiert:** Game Center ist ein Dienst von Apple. Bist du auf deinem iPhone bei Game Center angemeldet, meldet sich die App beim Start dort an und überträgt, wie weit du bei den Erfolgen des Spiels bist, etwa „Erste Form“ oder „Kapitel I“. Grundlage dafür sind deine Wertungen. Die Erfolge erscheinen in deinem Profil in Game Center, und je nach deinen Einstellungen dort sehen sie auch deine Freunde. Ranglisten gibt es nicht.
 
 **Welche Daten:** nur der Stand der Erfolge, zugeordnet deinem Konto bei Game Center. Diese Angaben verknüpfe ich nicht mit den Signalen aus der Messung.
 
-**Zweck:** die Erfolge des Spiels vor der Veröffentlichung mit Testerinnen und Testern zu prüfen.
+**Zweck:** dir die Erfolge des Spiels in Game Center zu zeigen.
 
-**Rechtsgrundlage:** mein berechtigtes Interesse an diesem Test (Art. 6 Abs. 1 lit. f DSGVO). Für die Verarbeitung in Game Center selbst gilt die Datenschutzerklärung von Apple.
+**Rechtsgrundlage:** mein berechtigtes Interesse, das Spiel mit Erfolgen in Game Center anzubieten (Art. 6 Abs. 1 lit. f DSGVO). Für die Verarbeitung in Game Center selbst gilt die Datenschutzerklärung von Apple.
 
 **Wenn du das nicht möchtest:** Bist du nicht bei Game Center angemeldet, überträgt die App dorthin nichts. Abmelden kannst du dich in den Einstellungen deines iPhone unter „Game Center“. „Wertung löschen“ in der App setzt erreichte Erfolge in Game Center nicht zurück, das verwaltet Apple.
 
@@ -79,7 +79,7 @@ TestFlight ist ein Dienst von Apple. Wenn du darüber eine Rückmeldung, ein Bil
 ## Empfänger
 
 - **TelemetryDeck GmbH**, Von-der-Tann-Str. 54, 86159 Augsburg, Deutschland: Auswertung der Signale aus der Testfassung. TelemetryDeck verarbeitet die Daten nach eigenen Angaben in der Europäischen Union. [Datenschutzerklärung von TelemetryDeck](https://telemetrydeck.com/privacy/)
-- **Apple Inc.**, One Apple Park Way, Cupertino, CA 95014, USA: TestFlight und, in der Testfassung, Game Center. [Datenschutzerklärung von Apple](https://www.apple.com/de/legal/privacy/)
+- **Apple Inc.**, One Apple Park Way, Cupertino, CA 95014, USA: TestFlight und Game Center. [Datenschutzerklärung von Apple](https://www.apple.com/de/legal/privacy/)
 
 Für Download und Updates der App über den App Store und über TestFlight gilt die Datenschutzerklärung von Apple. Auf diese Verarbeitung habe ich keinen Einfluss.
 
