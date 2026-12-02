@@ -60,8 +60,6 @@ The app sends no name, no email address, no location and no freely entered text.
 
 ## Game Center
 
-This section applies to the version from the App Store and to the test version.
-
 **What happens:** Game Center is a service of Apple. If you are signed in to Game Center on your iPhone, the app signs in there at launch and transmits how far you have come with the game’s achievements, for example “First Form” or “Chapter I”. They are based on your scores. The achievements appear in your Game Center profile, and depending on your settings there, your friends can see them too. There are no leaderboards.
 
 **Which data:** only the progress of the achievements, linked to your Game Center account. I do not link this information with the signals from the measurement.
