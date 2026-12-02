@@ -58,8 +58,6 @@ Die App sendet keinen Namen, keine E-Mail-Adresse, keinen Standort und keinen fr
 
 ## Game Center
 
-Dieser Abschnitt gilt für die Fassung aus dem App Store und für die Testfassung.
-
 **Was passiert:** Game Center ist ein Dienst von Apple. Bist du auf deinem iPhone bei Game Center angemeldet, meldet sich die App beim Start dort an und überträgt, wie weit du bei den Erfolgen des Spiels bist, etwa „Erste Form“ oder „Kapitel I“. Grundlage dafür sind deine Wertungen. Die Erfolge erscheinen in deinem Profil in Game Center, und je nach deinen Einstellungen dort sehen sie auch deine Freunde. Ranglisten gibt es nicht.
 
 **Welche Daten:** nur der Stand der Erfolge, zugeordnet deinem Konto bei Game Center. Diese Angaben verknüpfe ich nicht mit den Signalen aus der Messung.
