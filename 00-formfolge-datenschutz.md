@@ -1,12 +1,15 @@
 ---
-layout: page
+layout: formfolge-text
+lang: de
 title: Datenschutzerklärung der App „Formfolge“
+heading: Datenschutz
+description: Welche Daten die App „Formfolge“ verarbeitet, wohin sie gehen und welche Rechte du hast.
 permalink: /formfolge/datenschutz.html
+url_de: /formfolge/datenschutz.html
+url_en: /formfolge/en/privacy.html
 ---
 
 Diese Datenschutzerklärung gilt für das iPhone-Spiel „Formfolge“. Sie beschreibt, welche Daten die App verarbeitet, wohin sie gehen und welche Rechte du hast. Sie unterscheidet zwischen der Fassung aus dem App Store und der Testfassung (Beta), die über TestFlight verteilt wird.
-
-An English translation is available: [Privacy policy](/formfolge/en/privacy.html).
 
 ## Kurzfassung
 
@@ -23,7 +26,7 @@ Berlepschstraße 4
 Deutschland  
 E-Mail: <mail@michael-kuehnel.de>
 
-Siehe auch [Impressum](/impressum.html).
+Siehe auch [Impressum](/formfolge/impressum.html).
 
 ## Daten, die auf deinem iPhone bleiben
 
