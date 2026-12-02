@@ -71,6 +71,29 @@ h1 {
   letter-spacing: -0.03em;
 }
 
+/* Page title as in the app ("Regeln"): Jost 300, 40 pt. */
+h1.seite { font-size: 40px; line-height: 42px; letter-spacing: -0.02em; }
+
+/* Running text of the legal pages: sections open with a ruled label row like the app's section headers. */
+.text { padding-bottom: 8px; border-bottom: var(--rule); }
+.text > * { margin: 0 16px 16px; }
+.text > :first-child { margin-top: 20px; }
+.text h2 {
+  margin: 24px 0 16px;
+  padding: 14px 16px;
+  color: var(--gray);
+  border-top: var(--rule);
+  border-bottom: var(--rule);
+  font: 500 11px/13.2px "Jost", system-ui, sans-serif;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.text > h2:first-child { margin-top: 0; border-top: 0; }
+.text ul { padding-left: 20px; }
+.text li + li { margin-top: 6px; }
+.text strong { font-weight: 400; font-style: italic; }
+.text a { overflow-wrap: anywhere; }
+
 .satz { margin: 12px 0 0; font-style: italic; font-size: 18px; line-height: 26px; }
 
 .spiel { display: grid; grid-template-columns: 1fr; border-bottom: var(--rule); }

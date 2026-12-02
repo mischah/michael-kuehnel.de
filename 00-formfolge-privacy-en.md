@@ -1,7 +1,12 @@
 ---
-layout: page
+layout: formfolge-text
+lang: en
 title: Privacy policy of the app “Formfolge”
+heading: Privacy
+description: Which data the app “Formfolge” processes, where it goes and what rights you have.
 permalink: /formfolge/en/privacy.html
+url_de: /formfolge/datenschutz.html
+url_en: /formfolge/en/privacy.html
 ---
 
 This privacy policy applies to the iPhone game “Formfolge”. It describes which data the app processes, where it goes and what rights you have. It distinguishes between the version from the App Store and the test version (beta) distributed through TestFlight.
@@ -23,7 +28,7 @@ Berlepschstraße 4
 Germany  
 Email: <mail@michael-kuehnel.de>
 
-See also the [legal notice](/impressum.html) (in German).
+See also the [legal notice](/formfolge/impressum.html) (in German).
 
 ## Data that stays on your iPhone
 

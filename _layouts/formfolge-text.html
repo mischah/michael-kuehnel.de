@@ -1,0 +1,34 @@
+---
+layout: formfolge
+---
+{% if page.lang == "en" %}{% assign home = "/formfolge/en/" %}{% else %}{% assign home = "/formfolge/" %}{% endif %}
+<main class="blatt">
+  <header class="kopf">
+    <a href="{{ home }}">Formfolge</a>
+    {% if page.lang == "en" and page.url_de %}
+    <a href="{{ page.url_de }}" hreflang="de" lang="de">Deutsch</a>
+    {% elsif page.lang == "de" and page.url_en %}
+    <a href="{{ page.url_en }}" hreflang="en" lang="en">English</a>
+    {% endif %}
+  </header>
+
+  <div class="titel">
+    <h1 class="seite">{{ page.heading }}</h1>
+  </div>
+
+  <article class="text">
+    {{ content }}
+  </article>
+
+  {% if page.lang == "en" %}
+  <nav class="tasten" aria-label="Legal">
+    <a href="/formfolge/en/privacy.html">Privacy</a>
+    <a href="/formfolge/impressum.html" hreflang="de">Legal notice (German)</a>
+  </nav>
+  {% else %}
+  <nav class="tasten" aria-label="Rechtliches">
+    <a href="/formfolge/datenschutz.html">Datenschutz</a>
+    <a href="/formfolge/impressum.html">Impressum</a>
+  </nav>
+  {% endif %}
+</main>
