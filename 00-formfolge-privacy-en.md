@@ -12,6 +12,7 @@ This is a translation of the [German privacy policy](/formfolge/datenschutz.html
 
 - The version from the App Store does not go online and collects no data. Your progress, your scores and your settings stay on your iPhone.
 - Only the test version from TestFlight sends anonymous usage signals to the service TelemetryDeck in Germany, so that I can see where the game is too easy, too hard or hard to understand.
+- If you are signed in to Game Center, the test version also reports your achievements in the game to Apple’s Game Center.
 - There is no account, no advertising, no tracking and there are no in-app purchases.
 
 ## Controller
@@ -52,6 +53,20 @@ The app sends no name, no email address, no location and no freely entered text.
 
 **Storage period:** The signals are stored at TelemetryDeck. I delete them no later than six months after the end of testing. According to TelemetryDeck, parts of them may remain in its backups for up to three months longer. Because the identifier cannot be linked to a person, the signals of a single installation cannot be deleted selectively.
 
+## Game Center in the test version
+
+This section applies only to the test version from TestFlight. The version from the App Store does not use Game Center.
+
+**What happens:** Game Center is a service of Apple. If you are signed in to Game Center on your iPhone, the test version signs in there at launch and transmits how far you have come with the game’s achievements, for example “First Form” or “Chapter I”. They are based on your scores. The achievements appear in your Game Center profile, and depending on your settings there, your friends can see them too. There are no leaderboards.
+
+**Which data:** only the progress of the achievements, linked to your Game Center account. I do not link this information with the signals from the measurement.
+
+**Purpose:** to test the game’s achievements with testers before release.
+
+**Legal basis:** my legitimate interest in this test (Art. 6(1)(f) GDPR). The processing within Game Center itself is subject to Apple’s privacy policy.
+
+**If you do not want this:** If you are not signed in to Game Center, the app transmits nothing there. You can sign out in your iPhone’s Settings under “Game Center”. “Clear score” in the app does not reset achievements reached in Game Center; Apple manages those.
+
 ## Feedback through TestFlight
 
 TestFlight is a service of Apple. When you send feedback, a screenshot or a crash report through it, I receive it from Apple together with technical information about the device and iOS version. If you were invited to the test by email, I also see your email address. I use this information only to fix bugs and improve the game, and I do not link it with the signals from the measurement.
@@ -61,7 +76,7 @@ TestFlight is a service of Apple. When you send feedback, a screenshot or a cras
 ## Recipients
 
 - **TelemetryDeck GmbH**, Von-der-Tann-Str. 54, 86159 Augsburg, Germany: analysis of the signals from the test version. According to TelemetryDeck, it processes the data in the European Union. [TelemetryDeck privacy policy](https://telemetrydeck.com/privacy/)
-- **Apple Inc.**, One Apple Park Way, Cupertino, CA 95014, USA: TestFlight. [Apple privacy policy](https://www.apple.com/legal/privacy/)
+- **Apple Inc.**, One Apple Park Way, Cupertino, CA 95014, USA: TestFlight and, in the test version, Game Center. [Apple privacy policy](https://www.apple.com/legal/privacy/)
 
 Downloading and updating the app through the App Store and TestFlight is subject to Apple’s privacy policy. I have no influence on this processing.
 
