@@ -62,13 +62,34 @@ description: Würfel auf einem Raster, Flächen zum Herausziehen, eine vorgegebe
     </ul>
   </section>
 
+  {% assign app_store_id = site.data.formfolge.app_store_id | default: "" | append: "" %}
+  {% assign beta_url = site.data.formfolge.beta_url | default: "" %}
+  {% if app_store_id != "" and beta_url != "" %}
+  <section aria-labelledby="beta">
+    <h2 class="abschnitt" id="beta">Beta</h2>
+    <dl class="zeilen">
+      <div class="zeile">
+        <dt>Testen</dt>
+        <dd>Bis zum Start läuft eine Testfassung über TestFlight, für das iPhone ab iOS 26.6. Sie zählt anonym, welche Aufgaben geöffnet und gelöst werden (<a href="/formfolge/datenschutz.html#messen-in-der-testfassung-testflight">Datenschutz</a>). Die Plätze sind begrenzt: <a href="{{ beta_url }}">An der Beta teilnehmen</a>.</dd>
+      </div>
+    </dl>
+  </section>
+  {% endif %}
+
   <section aria-labelledby="erscheinen">
     <h2 class="abschnitt" id="erscheinen">App Store</h2>
     <dl class="zeilen">
+      {% if app_store_id != "" %}
+      <div class="zeile">
+        <dt>Vorbestellen</dt>
+        <dd><a href="https://apps.apple.com/de/app/id{{ app_store_id }}">Formfolge im App Store</a>. Erscheint am 28. Januar 2027 für das iPhone, deutsch und englisch. Abgebucht wird erst am Erscheinungstag.</dd>
+      </div>
+      {% else %}
       <div class="zeile">
         <dt>Erscheint</dt>
         <dd>Anfang 2027 für das iPhone, deutsch und englisch.</dd>
       </div>
+      {% endif %}
     </dl>
   </section>
 

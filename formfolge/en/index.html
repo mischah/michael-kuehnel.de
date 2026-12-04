@@ -62,13 +62,34 @@ description: Cubes on a grid, faces to pull out, a given form. A quiet puzzle ga
     </ul>
   </section>
 
+  {% assign app_store_id = site.data.formfolge.app_store_id | default: "" | append: "" %}
+  {% assign beta_url = site.data.formfolge.beta_url | default: "" %}
+  {% if app_store_id != "" and beta_url != "" %}
+  <section aria-labelledby="beta">
+    <h2 class="abschnitt" id="beta">Beta</h2>
+    <dl class="zeilen">
+      <div class="zeile">
+        <dt>Testing</dt>
+        <dd>Until release there is a test version on TestFlight, for iPhone with iOS 26.6 or later. It counts anonymously which levels are opened and solved (<a href="/formfolge/en/privacy.html#measurement-in-the-test-version-testflight">privacy</a>). Places are limited: <a href="{{ beta_url }}">Join the beta</a>.</dd>
+      </div>
+    </dl>
+  </section>
+  {% endif %}
+
   <section aria-labelledby="release">
     <h2 class="abschnitt" id="release">App Store</h2>
     <dl class="zeilen">
+      {% if app_store_id != "" %}
+      <div class="zeile">
+        <dt>Pre-order</dt>
+        <dd><a href="https://apps.apple.com/app/id{{ app_store_id }}">Formfolge on the App Store</a>. Out on 28 January 2027 for iPhone, in English and German. You are charged on release day, not before.</dd>
+      </div>
+      {% else %}
       <div class="zeile">
         <dt>Coming</dt>
         <dd>Early 2027 for iPhone, in English and German.</dd>
       </div>
+      {% endif %}
     </dl>
   </section>
 
