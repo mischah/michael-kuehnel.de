@@ -3,7 +3,7 @@
 # Apple ID of the app: the number under "App Information" in App Store Connect.
 # While it is empty, the page says "early 2027" and shows no beta section.
 # Once it is set, the page links to the pre-order on the App Store.
-app_store_id:
+app_store_id: 6839665107
 
 # Public TestFlight link. Shown as the section "Beta" only once app_store_id is set,
 # so that everyone who comes for the beta can also pre-order. Empty it when the beta ends.
