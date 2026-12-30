@@ -1,0 +1,5 @@
+# FADELINE info page (/fadeline/ and /fadeline/en/).
+
+# Apple ID of the app: the number under "App Information" in App Store Connect.
+# The link leads to an error page until Apple has released the app.
+app_store_id: 6851730458

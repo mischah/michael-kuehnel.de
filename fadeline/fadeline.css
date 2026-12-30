@@ -1,0 +1,117 @@
+/* FADELINE: black like the game, cyan for the trail, white for everything one reads.
+   System fonts only, as in the app. */
+
+:root {
+  --bg: #000;
+  --ink: #fff;
+  --soft: #d2d2d2;
+  --line: #333;
+  --trail: #00f0ff;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--bg); color-scheme: dark; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font: 400 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  overflow-x: clip;
+}
+
+h1, h2, h3, p, ul { margin: 0; }
+h1, h2, h3 { font-weight: 800; line-height: 1.1; text-wrap: balance; }
+
+a { color: var(--trail); text-underline-offset: 3px; }
+a:hover { color: var(--ink); }
+a:focus-visible { outline: 2px solid var(--trail); outline-offset: 4px; }
+
+.breite { max-width: 1160px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+
+/* Wordmark as in the game: FADE filled, LINE as an outline. Helvetica, because the outline of the
+   system font shows overlapping paths in the N. */
+.marke { font: 700 24px/1 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: 0.05em; color: var(--ink); text-decoration: none; }
+.marke span { color: transparent; -webkit-text-stroke: 1px var(--ink); }
+
+/* Header and footer */
+.kopf { border-bottom: 1px solid var(--line); }
+.fuss { border-top: 1px solid var(--line); }
+.kopf .breite, .fuss .breite { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 28px; }
+.kopf .breite { padding-top: 14px; padding-bottom: 14px; }
+.fuss .breite { padding-top: 24px; padding-bottom: 32px; }
+.kopf nav, .fuss nav { display: flex; flex-wrap: wrap; column-gap: 24px; }
+.kopf a, .fuss a { display: inline-flex; align-items: center; min-height: 44px; }
+.kopf nav a, .fuss nav a { color: #b4b4b4; font-size: 16px; text-decoration: none; }
+.kopf nav a:hover, .fuss nav a:hover, .kopf nav a[aria-current] { color: var(--ink); text-decoration: underline; }
+.fuss p { color: #b4b4b4; font-size: 16px; }
+
+/* The trail */
+svg path { fill: none; stroke: var(--trail); stroke-width: 7; stroke-linecap: round; }
+svg circle { fill: var(--trail); }
+svg .schein { stroke-width: 18; stroke-opacity: 0.25; }
+svg .frisch { stroke-opacity: 0.4; }
+
+/* Start page: opening */
+.auftakt { position: relative; overflow: hidden; }
+.auftakt > svg { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.9; }
+.auftakt > svg path { stroke-width: 9; }
+.auftakt > svg .schein { stroke-width: 22; stroke-opacity: 0.22; }
+.auftakt > svg .weit { stroke-width: 44; stroke-opacity: 0.1; }
+.auftakt > svg .hof { fill-opacity: 0.2; }
+.auftakt .breite { position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 56px; padding-top: 72px; padding-bottom: 72px; }
+.auftakt .worte { flex: 1 1 440px; min-width: 0; max-width: 600px; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
+.auftakt h1 { font-size: clamp(50px, 8vw, 96px); cursor: default; }
+.auftakt h1 span { -webkit-text-stroke-width: 1.5px; }
+.auftakt .satz { font-size: clamp(26px, 3vw, 36px); font-weight: 700; line-height: 1.2; text-wrap: balance; }
+.auftakt .worte p:not(.satz) { max-width: 480px; font-size: 18px; color: #dcdcdc; }
+.knopf { display: inline-flex; align-items: center; min-height: 56px; padding: 0 30px; border: 2px solid var(--ink); border-radius: 40px; background: var(--bg); color: var(--ink); font-size: 18px; font-weight: 700; text-decoration: none; }
+.knopf:hover { background: var(--ink); color: var(--bg); }
+
+.bild { display: block; width: 100%; height: auto; border: 2px solid #6a6a6a; border-radius: 32px; background: var(--bg); }
+.auftakt .bild { width: 300px; max-width: 100%; margin: 0 auto; box-shadow: 0 0 40px rgba(0, 240, 255, 0.35); }
+
+/* Start page: sections */
+.teil { padding-top: 72px; padding-bottom: 80px; }
+.teil h2 { font-size: clamp(30px, 4vw, 44px); }
+.auftakt + section { border-top: 1px solid var(--line); }
+
+.schritte { display: flex; flex-wrap: wrap; gap: 40px; margin-top: 32px; }
+.schritte > div { flex: 1 1 260px; display: flex; flex-direction: column; gap: 10px; }
+.schritte svg { width: 100%; height: auto; }
+.schritte svg .weg { stroke: #7a7a7a; stroke-width: 3; stroke-dasharray: 1 13; }
+.schritte h3 { font-size: 24px; }
+.schritte p { color: var(--soft); }
+
+.hell { background: #fff; color: #000; }
+.hell p { max-width: 620px; margin: 12px 0 36px; color: #3c3c3c; font-size: 18px; }
+.bilder { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 24px; padding: 0; list-style: none; }
+
+.zahlen { display: flex; flex-wrap: wrap; gap: 32px; margin: 0 0 48px; }
+.zahlen div { flex: 1 1 130px; display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 4px; padding-top: 16px; border-top: 2px solid var(--ink); }
+.zahlen dt { color: var(--soft); }
+.zahlen dd { margin: 0; font-size: 64px; font-weight: 800; line-height: 1; }
+.schluss { max-width: 720px; font-size: clamp(22px, 2.6vw, 30px); font-weight: 700; line-height: 1.3; }
+
+/* Text pages: each heading stands to the left of its paragraphs */
+.seite { padding-top: 56px; padding-bottom: 80px; }
+.seite h1 { font-size: clamp(34px, 6vw, 60px); }
+.linie { display: block; width: 100%; height: auto; margin-top: 20px; }
+.linie path { stroke-width: 6; }
+.linie .schein { stroke-width: 16; }
+
+.text { color: #dcdcdc; }
+.text > * { margin-top: 14px; max-width: 680px; }
+.text > p:first-child { margin-top: 28px; color: var(--ink); font-size: 20px; line-height: 1.5; }
+.text h2 { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); max-width: none; color: var(--ink); font-size: 22px; line-height: 1.25; }
+.text ul { padding-left: 22px; }
+.text li + li { margin-top: 8px; }
+.text a[href^="mailto:"] { white-space: nowrap; }
+
+@media (min-width: 860px) {
+  .text { display: grid; grid-template-columns: 340px minmax(0, 1fr); }
+  .text > * { grid-column: 2; }
+  .text > p:first-child { grid-column: 1 / -1; }
+  .text h2 { grid-column: 1; padding-right: 48px; }
+  .text h2 + * { max-width: none; margin-top: 40px; padding-top: 24px; padding-right: max(0px, 100% - 680px); border-top: 1px solid var(--line); }
+}

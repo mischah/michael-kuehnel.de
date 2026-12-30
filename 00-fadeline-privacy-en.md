@@ -1,10 +1,13 @@
 ---
-layout: page
+layout: fadeline-text
+lang: en
 title: Privacy policy of the app “FADELINE”
+heading: Privacy
+description: Which data the iPhone game “FADELINE” processes and what rights you have.
 permalink: /fadeline/en/privacy.html
+url_de: /fadeline/datenschutz.html
+url_en: /fadeline/en/privacy.html
 ---
-
-<a href="/fadeline/datenschutz.html" hreflang="de" lang="de">Deutsche Fassung</a>
 
 This privacy policy applies to the iPhone game “FADELINE”. It describes which data the game processes and what rights you have.
 
@@ -25,7 +28,7 @@ Berlepschstraße 4<br>
 Germany<br>
 Email: <a href="mailto:mail@michael-kuehnel.de">mail@michael-kuehnel.de</a>
 
-See also the <a href="/impressum" hreflang="de">legal notice</a> (in German).
+See also the <a href="/fadeline/impressum.html" hreflang="de">legal notice</a> (in German).
 
 ## Data that stays on your iPhone
 
