@@ -8,8 +8,6 @@ permalink: /fadeline/en/privacy.html
 
 This privacy policy applies to the iPhone game “FADELINE”. It describes which data the game processes and what rights you have.
 
-This is a translation of the <a href="/fadeline/datenschutz.html" hreflang="de">German privacy policy</a>. If the two differ, the German version applies.
-
 ## Summary
 
 - FADELINE collects no personal data and sends nothing to me or to third parties.
