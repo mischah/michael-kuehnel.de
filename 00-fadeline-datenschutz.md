@@ -1,10 +1,13 @@
 ---
-layout: page
+layout: fadeline-text
+lang: de
 title: Datenschutzerklärung der App „FADELINE“
+heading: Datenschutz
+description: Welche Daten das iPhone-Spiel „FADELINE“ verarbeitet und welche Rechte du hast.
 permalink: /fadeline/datenschutz.html
+url_de: /fadeline/datenschutz.html
+url_en: /fadeline/en/privacy.html
 ---
-
-<a href="/fadeline/en/privacy.html" hreflang="en" lang="en">English version</a>
 
 Diese Datenschutzerklärung gilt für das iPhone-Spiel „FADELINE“. Sie beschreibt, welche Daten das Spiel verarbeitet und welche Rechte du hast.
 
@@ -25,7 +28,7 @@ Berlepschstraße 4<br>
 Deutschland<br>
 E-Mail: <a href="mailto:mail@michael-kuehnel.de">mail@michael-kuehnel.de</a>
 
-Siehe auch <a href='/impressum'>Impressum</a>.
+Siehe auch <a href="/fadeline/impressum.html">Impressum</a>.
 
 ## Daten, die auf deinem iPhone bleiben
 

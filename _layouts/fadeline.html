@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#000000">
+  <title>{{ page.title }}</title>
+  <meta name="description" content="{{ page.description }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  {% if page.url_de and page.url_en %}
+  <link rel="alternate" hreflang="de" href="{{ site.url }}{{ page.url_de }}">
+  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ page.url_en }}">
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ page.url_en }}">
+  {% endif %}
+  <link rel="icon" type="image/png" href="/fadeline/medien/icon.png">
+  <link rel="apple-touch-icon" href="/fadeline/medien/icon.png">
+  <link rel="stylesheet" href="/fadeline/fadeline.css">
+  <meta property="og:title" content="FADELINE">
+  <meta property="og:description" content="{{ page.description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ site.url }}/fadeline/medien/planet-{{ page.lang }}.png">
+</head>
+<body>
+  {% if page.lang == "en" %}{% assign home = "/fadeline/en/" %}{% else %}{% assign home = "/fadeline/" %}{% endif %}
+  <header class="kopf">
+    <div class="breite">
+      <a class="marke" href="{{ home }}" aria-label="FADELINE">FADE<span>LINE</span></a>
+      <nav aria-label="{% if page.lang == 'en' %}Pages{% else %}Seiten{% endif %}">
+        <a href="{{ home }}support.html"{% if page.heading == "Support" %} aria-current="page"{% endif %}>Support</a>
+        {% if page.lang == "en" and page.url_de %}
+        <a href="{{ page.url_de }}" hreflang="de" lang="de">Deutsch</a>
+        {% elsif page.lang == "de" and page.url_en %}
+        <a href="{{ page.url_en }}" hreflang="en" lang="en">English</a>
+        {% endif %}
+      </nav>
+    </div>
+  </header>
+
+  {{ content }}
+
+  <footer class="fuss">
+    <div class="breite">
+      {% if page.lang == "en" %}
+      <p>A game by Michael Kühnel</p>
+      <nav aria-label="Legal">
+        <a href="/fadeline/en/support.html">Support</a>
+        <a href="/fadeline/en/privacy.html">Privacy</a>
+        <a href="/fadeline/impressum.html" hreflang="de">Legal notice (German)</a>
+      </nav>
+      {% else %}
+      <p>Ein Spiel von Michael Kühnel</p>
+      <nav aria-label="Rechtliches">
+        <a href="/fadeline/support.html">Support</a>
+        <a href="/fadeline/datenschutz.html">Datenschutz</a>
+        <a href="/fadeline/impressum.html">Impressum</a>
+      </nav>
+      {% endif %}
+    </div>
+  </footer>
+</body>
+</html>
