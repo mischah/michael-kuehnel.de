@@ -4,6 +4,8 @@ title: Datenschutzerklärung der App „FADELINE“
 permalink: /fadeline/datenschutz.html
 ---
 
+<a href="/fadeline/en/privacy.html" hreflang="en" lang="en">English version</a>
+
 Diese Datenschutzerklärung gilt für das iPhone-Spiel „FADELINE“. Sie beschreibt, welche Daten das Spiel verarbeitet und welche Rechte du hast.
 
 ## Kurzfassung
