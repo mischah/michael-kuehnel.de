@@ -70,6 +70,11 @@ svg .frisch { stroke-opacity: 0.4; }
 
 .bild { display: block; width: 100%; height: auto; border: 2px solid #6a6a6a; border-radius: 32px; background: var(--bg); }
 .auftakt .bild { width: 300px; max-width: 100%; margin: 0 auto; box-shadow: 0 0 40px rgba(0, 240, 255, 0.35); }
+.demo { display: flex; flex-direction: column; align-items: center; gap: 16px; margin: 0 auto; }
+.demo button { min-height: 44px; padding: 0 24px; border: 2px solid var(--ink); border-radius: 40px; background: var(--bg); color: var(--ink); font: inherit; font-size: 16px; font-weight: 700; cursor: pointer; }
+.demo button[hidden] { display: none; }
+.demo button:hover { background: var(--ink); color: var(--bg); }
+.demo button:focus-visible { outline: 2px solid var(--trail); outline-offset: 4px; }
 
 /* Start page: sections */
 .teil { padding-top: 72px; padding-bottom: 80px; }
