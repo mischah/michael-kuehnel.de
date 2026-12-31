@@ -59,5 +59,28 @@
       {% endif %}
     </div>
   </footer>
+  <script>
+    // The demo loops silently. It stands still for those who ask for reduced motion, and the button
+    // below it stops and starts it (WCAG 2.2.2).
+    (function () {
+      var video = document.querySelector(".demo video");
+      var button = document.querySelector(".demo button");
+      if (!video || !button) return;
+      function update() {
+        button.textContent = video.paused ? button.dataset.play : button.dataset.pause;
+      }
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        video.removeAttribute("autoplay");
+        video.pause();
+      }
+      button.hidden = false;
+      button.addEventListener("click", function () {
+        if (video.paused) { video.play(); } else { video.pause(); }
+      });
+      video.addEventListener("play", update);
+      video.addEventListener("pause", update);
+      update();
+    })();
+  </script>
 </body>
 </html>
